@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>校園AI動畫影片工廠｜免費下載</title>
+<meta name="description" content="給國小老師的 AI 動畫影片製作工具：主題、課文、簡報或學生繪本，變成有配音、有字幕的動畫影片。Windows 免費下載。">
+<style>
+  :root { --blue:#1e3a8a; --blue2:#2563eb; --sky:#0ea5e9; --gold:#facc15; --ink:#1e293b; --muted:#64748b; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family:'Segoe UI','Microsoft JhengHei','Noto Sans TC',sans-serif; color:var(--ink); background:#f8fafc; line-height:1.7; }
+  a { color:var(--blue2); }
+  .wrap { max-width:1060px; margin:0 auto; padding:0 20px; }
+  header { background:linear-gradient(120deg,var(--blue) 0%,var(--blue2) 55%,var(--sky) 100%); color:#fff; padding:64px 0 72px; position:relative; overflow:hidden; }
+  header:after { content:"🎬"; position:absolute; right:6%; top:30px; font-size:160px; opacity:.13; }
+  header h1 { font-size:clamp(30px,5vw,48px); margin:0 0 10px; font-weight:900; letter-spacing:1px; }
+  header p.lead { font-size:clamp(16px,2.2vw,20px); color:#dbeafe; margin:0 0 26px; max-width:680px; }
+  .badge { display:inline-block; background:var(--gold); color:var(--ink); font-weight:800; border-radius:999px; padding:3px 14px; font-size:14px; margin-bottom:16px; }
+  .btn { display:inline-block; text-decoration:none; font-weight:900; border-radius:12px; padding:14px 26px; font-size:18px; margin:6px 10px 6px 0; }
+  .btn-main { background:var(--gold); color:var(--ink); box-shadow:0 5px 0 #ca8a04; }
+  .btn-main:active { transform:translateY(2px); box-shadow:0 3px 0 #ca8a04; }
+  .btn-ghost { color:#fff; border:2px solid rgba(255,255,255,.7); }
+  .small { font-size:14px; color:#dbeafe; }
+  section { padding:56px 0 8px; }
+  h2 { font-size:28px; margin:0 0 18px; color:var(--blue); }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:16px; }
+  .card { background:#fff; border:1px solid #e2e8f0; border-radius:16px; padding:20px; box-shadow:0 4px 14px rgba(15,23,42,.05); }
+  .card .ico { font-size:34px; }
+  .card h3 { margin:6px 0 6px; font-size:19px; }
+  .card p { margin:0; color:#475569; font-size:15.5px; }
+  .vip { border:2px solid #f59e0b; background:linear-gradient(135deg,#fffbeb,#fef3c7); }
+  .tag { font-size:12px; background:#f59e0b; color:#fff; border-radius:999px; padding:1px 8px; margin-left:6px; vertical-align:middle; }
+  .steps { counter-reset:s; display:grid; grid-template-columns:repeat(auto-fit,minmax(130px,1fr)); gap:10px; }
+  .step { background:#fff; border:1px solid #e2e8f0; border-radius:14px; padding:14px 10px; text-align:center; font-weight:700; }
+  .step span { display:block; font-size:28px; }
+  ol.install li { margin-bottom:8px; }
+  .note { background:#eff6ff; border-left:5px solid var(--blue2); padding:12px 16px; border-radius:8px; font-size:15px; }
+  .req { color:var(--muted); font-size:15px; }
+  footer { margin-top:56px; background:#0f172a; color:#cbd5e1; padding:28px 0; font-size:14.5px; }
+  footer a { color:#facc15; }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <span class="badge" id="ver-badge">Windows 免費下載</span>
+    <h1>校園AI動畫影片工廠</h1>
+    <p class="lead">給國小老師的動畫影片製作工具。把<b>主題、課文、上課簡報或學生繪本</b>，變成有配音、有字幕、有背景音樂的動畫影片。</p>
+    <a class="btn btn-main" id="dl-btn" href="#">⬇️ 下載 Windows 安裝檔</a>
+    <a class="btn btn-ghost" href="#features">看看能做什麼</a>
+    <div class="small">支援 Windows 10／11（64 位元）。安裝檔已包含所有需要的元件，不用另外安裝 Python 或 FFmpeg。</div>
+  </div>
+</header>
+
+<section id="features">
+  <div class="wrap">
+    <h2>✨ 主要功能</h2>
+    <div class="grid">
+      <div class="card"><div class="ico">💡</div><h3>從主題一鍵規劃分鏡</h3><p>只要一個想法，就產生給 Gemini 的提示詞，貼回來自動建立分鏡與角色。</p></div>
+      <div class="card"><div class="ico">📑</div><h3>簡報、課本照片變動畫</h3><p>上傳上課簡報 PDF 或手機翻拍的課本，整理成引起動機的動畫。</p></div>
+      <div class="card"><div class="ico">🎬</div><h3>Google Flow 逐步帶著做</h3><p>每一幕都有現成提示詞與頁內步驟說明，複製到 Flow 就能產生 8 秒動畫。</p></div>
+      <div class="card"><div class="ico">🎭</div><h3>角色長相不跑掉</h3><p>角色庫統一角色外觀，跨幕、跨影片都能用同一個角色。</p></div>
+      <div class="card"><div class="ico">🎙️</div><h3>臺灣華語配音與錄音</h3><p>自動產生配音，也可以匯入老師或學生自己的錄音、外部配音平台的聲音。</p></div>
+      <div class="card"><div class="ico">💬</div><h3>字幕自動對齊</h3><p>字幕自動對上聲音，可逐句試聽、微調、換字。</p></div>
+      <div class="card"><div class="ico">🚀</div><h3>一鍵合成完整影片</h3><p>轉場、片頭片尾、背景音樂、字幕一次合成成 MP4。</p></div>
+      <div class="card"><div class="ico">🏞️</div><h3>不一定要有角色</h3><p>古詩、校園風景、建築、老照片，也能做成有旁白和字幕的影片。</p></div>
+      <div class="card vip"><div class="ico">📚</div><h3>學生繪本動起來<span class="tag">VIP</span></h3><p>學生手繪的繪本拍照上傳，每頁變成一幕，保留原畫風格讓畫面動起來。阿集老師會在研習現場提供 VIP 授權碼。</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>🧭 製作流程</h2>
+    <div class="steps">
+      <div class="step"><span>📝</span>1. 建立專案</div>
+      <div class="step"><span>✏️</span>2. 編輯分鏡</div>
+      <div class="step"><span>📋</span>3. Flow 提示詞</div>
+      <div class="step"><span>🎞️</span>4. 匯入影片</div>
+      <div class="step"><span>🎙️</span>5. 配音</div>
+      <div class="step"><span>💬</span>6. 字幕</div>
+      <div class="step"><span>🚀</span>7. 合成匯出</div>
+    </div>
+  </div>
+</section>
+
+<section id="install">
+  <div class="wrap">
+    <h2>📥 安裝步驟</h2>
+    <ol class="install">
+      <li>按上方「下載 Windows 安裝檔」，下載 <b>校園AI動畫影片工廠_v…_安裝檔.exe</b>。</li>
+      <li>點兩下安裝檔。如果出現藍色的「Windows 已保護您的電腦」，請按 <b>「其他資訊」→「仍要執行」</b>。</li>
+      <li>一路按「下一步」完成安裝（不需要系統管理員密碼）。</li>
+      <li>以後點兩下桌面上的 <b>「校園AI動畫影片工廠」</b> 就會自動開啟網頁介面。使用時請保留黑色小視窗，關掉它就是結束程式。</li>
+    </ol>
+    <div class="note">💾 您做的影片專案存在「文件」資料夾，升級或重新安裝軟體都不會被刪除；VIP 授權啟用後，升級也會保留。</div>
+    <p class="req">需求：Windows 10／11 64 位元、Chrome 或 Edge 瀏覽器、可上網（配音與 Google Flow 需要網路）。</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>👑 VIP 授權</h2>
+    <p>「學生繪本」是 VIP 功能。阿集老師會在研習現場提供 VIP 授權碼：打開軟體首頁 → 按「🔑 啟用 VIP 授權」→ 貼上授權碼 → 確認啟用。啟用一次就好。</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    作者：阿集老師｜網站：<a href="https://sites.google.com/view/linyuchi/" target="_blank" rel="noopener">阿集電腦教室</a>｜聯絡：<a href="mailto:chi168@gmail.com">chi168@gmail.com</a><br>
+    © 2026 阿集電腦教室
+  </div>
+</footer>
+
+<script>
+  // ⚙️ 發佈前只要改這一行：GitHub 帳號/儲存庫名稱
+  const GITHUB_REPO = "linyuchi58/ai-story-factory";
+
+  const dl = document.getElementById('dl-btn');
+  dl.href = `https://github.com/${GITHUB_REPO}/releases/latest`;
+  // 自動抓最新版的安裝檔與版本號（抓不到就連到 Releases 頁）
+  fetch(`https://api.github.com/repos/${GITHUB_REPO}/releases/latest`)
+    .then(r => r.ok ? r.json() : null)
+    .then(rel => {
+      if (!rel) return;
+      document.getElementById('ver-badge').textContent = `最新版本 ${rel.tag_name}｜Windows 免費下載`;
+      const exe = (rel.assets || []).find(a => /\.exe$/i.test(a.name));
+      if (exe) dl.href = exe.browser_download_url;
+    })
+    .catch(() => {});
+</script>
+</body>
+</html>

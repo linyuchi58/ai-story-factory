@@ -116,16 +116,27 @@
   // ⚙️ 發佈前只要改這一行：GitHub 帳號/儲存庫名稱
   const GITHUB_REPO = "linyuchi58/ai-story-factory";
 
+  // v3.10.0（老師）：網頁的下載按鈕「永遠」對應完整版「校園AI動畫影片工廠」。
+  // 同一個 Release 裡也可能放「繪本動起來」安裝檔（AIStoryFactory_Book_…，只給研習現場知道網址的人下載），
+  // 以前是抓「第一個 .exe」，按字母排序剛好抓到繪本版 → 改成只認完整版的英文檔名。
+  const FULL_ASSET_PREFIX = /^AIStoryFactory_v[0-9][0-9.]*_Setup\.exe$/i;
+  const isFull = (a) => FULL_ASSET_PREFIX.test(a.name) && !/book/i.test(a.name);
+
   const dl = document.getElementById('dl-btn');
   dl.href = `https://github.com/${GITHUB_REPO}/releases/latest`;
-  // 自動抓最新版的安裝檔與版本號（抓不到就連到 Releases 頁）
-  fetch(`https://api.github.com/repos/${GITHUB_REPO}/releases/latest`)
+  // 從最新的幾個正式版 Release 找「有完整版安裝檔」的那一個（抓不到就連到 Releases 頁）
+  fetch(`https://api.github.com/repos/${GITHUB_REPO}/releases?per_page=20`)
     .then(r => r.ok ? r.json() : null)
-    .then(rel => {
-      if (!rel) return;
-      document.getElementById('ver-badge').textContent = `最新版本 ${rel.tag_name}｜Windows 免費下載`;
-      const exe = (rel.assets || []).find(a => /\.exe$/i.test(a.name));
-      if (exe) dl.href = exe.browser_download_url;
+    .then(list => {
+      if (!Array.isArray(list)) return;
+      for (const rel of list) {
+        if (rel.draft || rel.prerelease) continue;
+        const exe = (rel.assets || []).find(isFull);
+        if (!exe) continue;
+        dl.href = exe.browser_download_url;
+        document.getElementById('ver-badge').textContent = `最新版本 ${rel.tag_name}｜Windows 免費下載`;
+        return;
+      }
     })
     .catch(() => {});
 </script>
